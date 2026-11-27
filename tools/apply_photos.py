@@ -16,9 +16,10 @@ from PIL import Image, ImageOps
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "composeApp" / "src" / "commonMain" / "composeResources" / "files" / "songs"
 SIZE = 800
-# Per-day crop centre where the default cuts badly. Day 9 is a gallery screenshot with a
-# "9/12" counter in the top 100 px, so its crop starts lower.
-CENTERING = {9: (0.5, 0.65)}
+# Per-day crop centre where the default cuts badly. Day 3 has "LUIS MIGUEL" lettering at the
+# bottom, so its crop starts at the top. Day 9 is a gallery screenshot with a "9/12" counter in
+# the top 100 px, so its crop starts lower.
+CENTERING = {3: (0.5, 0.0), 9: (0.5, 0.65)}
 
 
 def main():
