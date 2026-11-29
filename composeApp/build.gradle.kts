@@ -108,9 +108,9 @@ android {
         applicationId = "com.luismi.adviento"
         minSdk = 26
         targetSdk = 36
-        // versionCode mirrors versionName: 2026.1.3 -> 2026_01_03
-        versionCode = 20260103
-        versionName = "2026.1.3"
+        // versionCode mirrors versionName: 2026.1.4 -> 2026_01_04
+        versionCode = 20260104
+        versionName = "2026.1.4"
     }
     // Release keys live outside the repo, in ~/.gradle/gradle.properties (ADVIENTO_*).
     // Without them the release build is left unsigned.

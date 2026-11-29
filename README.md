@@ -28,6 +28,7 @@ El Adviento de LuisMi combines the magic of Christmas with Luis Miguel's music. 
 - **Album covers**: each door shows its song's cover, blurred until the door is opened.
 - **Persistent progress**: local SQLite database (SQLDelight) stores opened doors, play counts and settings.
 - **Native notifications**: an optional reminder every morning from December 1st to 25th, at a time you choose.
+- **Install counter**: the first time the app opens, it tells the website (`POST /api/installs`, only the app version and whether it is the test build, no identifier) so the download page can show a live install count. If the phone is offline it retries on the next launch.
 - **Spanish and English**: switch the language from Settings.
 - **Reset days**: close every door again from Settings.
 - **Test mode**: simulate any day of December, send a test notification and preview every door.
