@@ -4,7 +4,7 @@ An interactive Advent Calendar app featuring Luis Miguel's songs, now native on 
 
 Website and downloads: https://luismigueladviento.nikicoding.com
 
-Video (30 s, install and day 1): [El-Adviento-de-LuisMi-instalacion.mp4](https://github.com/NNKTV28/El-Adviento-de-LuisMi--/releases/download/2026.1.4/El-Adviento-de-LuisMi-instalacion.mp4)
+Video (24 s, how to install it, in Spanish): [El-Adviento-de-LuisMi-instalacion.mp4](https://github.com/NNKTV28/El-Adviento-de-LuisMi--/releases/download/2026.1.4/El-Adviento-de-LuisMi-instalacion.mp4)
 
 ## Branches
 
