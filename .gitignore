@@ -15,3 +15,7 @@ composeApp/src/commonMain/composeResources/files/songs/
 
 # Local secrets
 .env
+
+# Owner's day photos (third-party images): used by tools/apply_photos.py, not published
+fotos_luismi/
+__pycache__/

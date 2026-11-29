@@ -24,6 +24,7 @@ El Adviento de LuisMi combines the magic of Christmas with Luis Miguel's music. 
 - **Calendar grid**: doors 1–24 in a 4 × 6 grid; swipe down for door 25, which fills the whole screen.
 - **Daily unlock**: door N opens on December N and every door stays open through January.
 - **Offline songs**: 25 songs bundled with the app, played with the native players (`MediaPlayer` on Android, `AVAudioPlayer` on iOS).
+- **Media controls (Android)**: while a song plays, a notification with play/pause shows in the notification shade and on the lock screen, and the music keeps playing in the background or with the screen off.
 - **Album covers**: each door shows its song's cover, blurred until the door is opened.
 - **Persistent progress**: local SQLite database (SQLDelight) stores opened doors, play counts and settings.
 - **Native notifications**: an optional reminder every morning from December 1st to 25th, at a time you choose.

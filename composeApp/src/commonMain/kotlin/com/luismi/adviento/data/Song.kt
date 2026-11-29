@@ -17,6 +17,8 @@ data class Song(
 )
 
 object SongCatalog {
+    const val ARTIST = "Luis Miguel"
+
     private val json = Json { ignoreUnknownKeys = true }
 
     /** Reads the bundled songs.json produced by tools/download_songs.py. */
