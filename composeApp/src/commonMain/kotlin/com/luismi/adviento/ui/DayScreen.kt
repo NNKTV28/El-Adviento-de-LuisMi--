@@ -49,6 +49,8 @@ import com.luismi.adviento.data.Song
 import com.luismi.adviento.data.SongCatalog
 import com.luismi.adviento.i18n.LocalStrings
 import com.luismi.adviento.platform.AudioPlayer
+import com.luismi.adviento.platform.MediaLabels
+import com.luismi.adviento.platform.TrackInfo
 import kotlinx.coroutines.delay
 
 @Composable
@@ -62,7 +64,16 @@ fun DayScreen(day: Int, song: Song?, player: AudioPlayer, onPlayStarted: () -> U
 
     if (song != null) {
         LaunchedEffect(song.audio) {
-            player.load(SongCatalog.uriOf(song.audio))
+            player.load(
+                SongCatalog.uriOf(song.audio),
+                TrackInfo(
+                    title = song.title,
+                    artist = SongCatalog.ARTIST,
+                    album = song.album,
+                    coverUri = SongCatalog.uriOf(song.cover),
+                    labels = MediaLabels(strings.play, strings.pause, strings.closePlayer, strings.playbackChannel),
+                ),
+            )
             player.play()
             onPlayStarted()
             while (true) {

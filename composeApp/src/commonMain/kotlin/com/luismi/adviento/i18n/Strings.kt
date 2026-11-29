@@ -27,6 +27,9 @@ interface Strings {
     val songUnavailable: String
     val songUnavailableHint: String
     val play: String
+    val pause: String
+    val closePlayer: String
+    val playbackChannel: String
     val merryChristmas: String
 
     val progress: String
@@ -80,6 +83,9 @@ object SpanishStrings : Strings {
     override val songUnavailable = "Canción no disponible"
     override val songUnavailableHint = "Ejecuta tools/download_songs.py"
     override val play = "Reproducir"
+    override val pause = "Pausa"
+    override val closePlayer = "Cerrar"
+    override val playbackChannel = "Reproducción"
     override val merryChristmas = "¡Feliz Navidad!"
 
     override val progress = "Progreso"
@@ -137,6 +143,9 @@ object EnglishStrings : Strings {
     override val songUnavailable = "Song not available"
     override val songUnavailableHint = "Run tools/download_songs.py"
     override val play = "Play"
+    override val pause = "Pause"
+    override val closePlayer = "Close"
+    override val playbackChannel = "Playback"
     override val merryChristmas = "Merry Christmas!"
 
     override val progress = "Progress"

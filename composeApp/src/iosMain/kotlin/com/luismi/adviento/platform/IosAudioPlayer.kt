@@ -15,7 +15,7 @@ class IosAudioPlayer : AudioPlayer {
     override val positionMs: Long get() = ((player?.currentTime ?: 0.0) * 1000).toLong()
     override val durationMs: Long get() = ((player?.duration ?: 0.0) * 1000).toLong()
 
-    override fun load(uri: String) {
+    override fun load(uri: String, track: TrackInfo) {
         stop()
         // Playback category: keeps playing with the silent switch on and in the background.
         AVAudioSession.sharedInstance().run {
