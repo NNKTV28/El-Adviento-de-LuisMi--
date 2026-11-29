@@ -8,6 +8,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.result.contract.ActivityResultContracts
 import com.luismi.adviento.platform.AndroidServices
+import com.luismi.adviento.platform.InstallReporter
 import kotlinx.coroutines.CompletableDeferred
 
 class MainActivity : ComponentActivity() {
@@ -24,6 +25,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
 
         val services = AndroidServices.get(applicationContext)
+        if (savedInstanceState == null) InstallReporter.reportOnce(applicationContext)
         AndroidServices.notifier(applicationContext).permissionRequester = {
             CompletableDeferred<Boolean>().also {
                 pendingPermission = it
